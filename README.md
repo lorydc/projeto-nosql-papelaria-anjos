@@ -23,8 +23,6 @@
 |---|
 | Amélia |
 | Lorena |
-| Luka |
-| Stephany |
 | Vinícios |
 
 ---
